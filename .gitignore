@@ -25,6 +25,12 @@ pm25_response.json
 # ── Confidential: partner API docs are handed to partners directly, never via the repo ──
 docs/external-api/
 
+# ── Excel data files: kept locally, never pushed ──
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+
 # ── Dependencies ──
 node_modules/
 
