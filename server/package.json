@@ -12,7 +12,7 @@
     "dotenv": "^16.4.5",
     "exceljs": "^3.10.0",
     "express": "^5.1.0",
-    "mongodb": "^6.9.0",
+    "mongodb": "^7.10.1",
     "node-cron": "^4.2.1",
     "nodemailer": "^8.0.1"
   },
